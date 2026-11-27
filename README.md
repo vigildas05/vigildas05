@@ -1,6 +1,13 @@
-<img width="800" height="450" alt="8a29c0d51bc9487c842446a1b6ab0fc3(2)" src="https://github.com/user-attachments/assets/ce2ebb27-0de7-4535-989f-2e16fb2ea303" />
-
-
+<p align="center">
+  <a href="https://portfolio-six-swart-48.vercel.app/" target="_blank">
+    <img
+      src="https://github.com/user-attachments/assets/3ecda508-de3a-4e5f-81f4-9fb592fa46c1"
+      alt="Vigil Das - Interactive 3D Developer Portfolio"
+      width="100%"
+    />
+  </a>
+</p>
+👆 This is my portfolio 😁 Click it! 
 # 💫 About Me  
 
 👋 Hey there! I’m **Vigil Das**, a curious learner and tech enthusiast currently pursuing my studies at the **Indian Institute of Information Technology (IIIT), Kottayam**.  
