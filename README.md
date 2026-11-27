@@ -1,4 +1,4 @@
-👆 This is my portfolio 😁 Click it! 
+👇This is my portfolio 😁 Click it! 
 <p align="center">
   <a href="https://portfolio-six-swart-48.vercel.app/" target="_blank">
     <img
