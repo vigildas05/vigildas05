@@ -8,7 +8,8 @@
   </a>
 </p>
 👆 This is my portfolio 😁 Click it! 
-# 💫 About Me  
+
+## 💫 About Me  
 
 👋 Hey there! I’m **Vigil Das**, a curious learner and tech enthusiast currently pursuing my studies at the **Indian Institute of Information Technology (IIIT), Kottayam**.  
 
